@@ -1,0 +1,221 @@
+.listado-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #1976D2;
+  margin: 0;
+}
+
+.btn-crear {
+  padding: 12px 25px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.btn-crear:hover {
+  background-color: #388E3C;
+}
+
+/* Formulario */
+.formulario {
+  background-color: #f5f5f5;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.formulario h2 {
+  color: #424242;
+  margin-bottom: 20px;
+}
+
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #424242;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.campo input:focus {
+  outline: none;
+  border-color: #1976D2;
+}
+
+.acepcion-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+
+.btn-eliminar-acepcion {
+  padding: 8px 12px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-agregar-acepcion {
+  padding: 8px 12px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.btn-agregar-acepcion:hover {
+  background-color: #0D47A1;
+}
+
+.botones-formulario {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-guardar, .btn-cancelar {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-guardar {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn-guardar:hover {
+  background-color: #388E3C;
+}
+
+.btn-cancelar {
+  background-color: #757575;
+  color: white;
+}
+
+.btn-cancelar:hover {
+  background-color: #424242;
+}
+
+
+.vacio {
+  text-align: center;
+  padding: 50px;
+  color: #757575;
+  font-size: 18px;
+}
+
+.palabra-card {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+  transition: all 0.3s;
+}
+
+.palabra-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eee;
+}
+
+.palabra-header h3 {
+  color: #1976D2;
+  margin: 0;
+  font-size: 24px;
+}
+
+.acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-editar, .btn-eliminar {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-editar {
+  background-color: orange;
+  color: white;
+}
+
+.btn-editar:hover {
+  background-color: #F57C00;
+}
+
+.btn-eliminar {
+  background-color: red;
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background-color: #D32F2F;
+}
+
+.acepciones-lista {
+  color: #424242;
+}
+
+.acepciones-lista strong {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.acepciones-lista ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.acepciones-lista li {
+  padding: 5px 0;
+}

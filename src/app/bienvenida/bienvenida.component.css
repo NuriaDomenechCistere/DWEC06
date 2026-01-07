@@ -1,0 +1,76 @@
+.bienvenida-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  color: #1976D2;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.mensaje {
+  background-color: #E3F2FD;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 30px 0;
+  text-align: left;
+}
+
+.resumen {
+  background-color: #f5f5f5;
+  padding: 30px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.resumen h2 {
+  color: #424242;
+  margin-bottom: 20px;
+}
+
+.contador {
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+.numero {
+  font-size: 32px;
+  color: #1976D2;
+  font-weight: bold;
+}
+
+.acciones {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background-color: #1976D2;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0D47A1;
+}
+
+.btn-secondary {
+  background-color: #757575;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #424242;
+}

@@ -1,18 +1,33 @@
+// src/app/app.module.ts
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule } from '@angular/forms';
+import { HttpClientModule } from '@angular/common/http';
 
-import { AppRoutingModule } from './app-routing.module';
+// IMPORTANTE: Importar desde app.routing.ts
+import { routing, appRoutingProviders } from './app.routing';
+
 import { AppComponent } from './app.component';
+import { BienvenidaComponent } from './bienvenida/bienvenida.component';
+import { PalabraComponent } from './palabra/palabra.component';
+import { ListadoComponent } from './listado/listado.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    BienvenidaComponent,
+    PalabraComponent,
+    ListadoComponent
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    FormsModule,
+    HttpClientModule,
+    routing  // ← Importar routing (no AppRoutingModule)
   ],
-  providers: [],
+  providers: [
+    appRoutingProviders  // ← Añadir los providers
+  ],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

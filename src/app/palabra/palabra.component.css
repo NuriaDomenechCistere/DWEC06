@@ -1,0 +1,154 @@
+.palabra-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #1976D2;
+  margin-bottom: 30px;
+}
+
+.busqueda {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.busqueda input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+}
+
+.busqueda input:focus {
+  outline: none;
+  border-color: #1976D2;
+}
+
+.btn-buscar, .btn-limpiar {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-buscar {
+  background-color: blueviolet;
+  color: white;
+}
+
+.btn-buscar:hover {
+  background-color: #a039f5;
+}
+
+
+.error {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+  background-color: #ffe2e6;
+  border-radius: 5px;
+}
+
+.cargando {
+  text-align: center;
+  font-size: 18px;
+}
+
+.exito {
+  color: green;
+  background-color: #d2ffd6;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.advertencia {
+  color: orange;
+  background-color: #f7e2c0;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.resultado {
+  background-color: #f5faf5;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.header-resultado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header-resultado h2 {
+  color: slateblue;
+  margin: 0;
+}
+
+.btn-guardar {
+  padding: 10px 20px;
+  background-color: seagreen;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-guardar:hover {
+  background-color: #4ec353;
+}
+
+.fonetica {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.acepciones h3 {
+  color: #424242;
+  margin-bottom: 15px;
+}
+
+.significado {
+  background-color: white;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.significado h4 {
+  color: #41a0ff;
+  margin-bottom: 10px;
+}
+
+.significado ul {
+  padding: 0;
+}
+
+.significado li {
+  padding: 8px 0;
+}
+
+
+.ejemplo {
+  color: #666;
+  margin-top: 5px;
+  margin-left: 15px;
+}

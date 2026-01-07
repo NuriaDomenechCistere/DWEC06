@@ -1,0 +1,29 @@
+<div class="bienvenida-container">
+  <h1>¡Bienvenido a tu diccionario personal!</h1>
+  
+  <div class="mensaje">
+    <p>Esta aplicación te permite:</p>
+    <ul>
+      <li>Buscar palabras en un diccionario en inglés</li>
+      <li>Guardar las palabras que te interesen, editarlas y eliminarlas</li>
+      <li>Añadir nuevas palabras a tu diccionario</li>
+    </ul>
+  </div>
+
+  
+  <div class="resumen">
+    <h2>Resumen</h2>
+    
+    <p *ngIf="cargando" class="cargando"> Barkatu, está cargando...</p>
+    
+    <p class="contador" *ngIf="!cargando">
+      <strong>Palabras guardadas:</strong> 
+      <span class="numero">{{ cantidadPalabras }}</span>
+    </p>
+    
+    <div class="acciones">
+      <a routerLink="/palabra" class="btn btn-primary">Buscar palabras</a>
+      <a routerLink="/listado" class="btn btn-secondary">Ver mi lista de palabras</a>
+    </div>
+  </div>
+</div>

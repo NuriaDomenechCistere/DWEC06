@@ -1,0 +1,52 @@
+<div class="palabra-container">
+  <h1>Buscar Palabra</h1>
+  
+  <!-- Formulario de búsqueda -->
+  <div class="busqueda">
+    <input 
+      type="text" 
+      [(ngModel)]="palabraBuscar"
+      name="palabra"
+      placeholder="Escribe una palabra en inglés">
+    <button (click)="buscar()" class="btn-buscar">Buscar</button>
+  </div>
+
+  <!-- Mensajes -->
+  <p *ngIf="error" class="error">{{ error }}</p>
+  <p *ngIf="cargando" class="cargando">Buscando palabra en el diccionario...</p>
+  <p *ngIf="mensajeGuardado" 
+     [class.exito]="mensajeGuardado.includes('guardada')"
+     [class.advertencia]="mensajeGuardado.includes('ya está')">
+    {{ mensajeGuardado }}
+  </p>
+
+  <!-- Resultados -->
+  <div *ngIf="resultado" class="resultado">
+    <div class="header-resultado">
+      <h2>{{ resultado.word }}</h2>
+      <button (click)="guardarEnLista()" class="btn-guardar">
+        Guardar a Mi Lista
+      </button>
+    </div>
+    
+    <p *ngIf="resultado.phonetic" class="fonetica">
+      {{ resultado.phonetic }}
+    </p>
+
+    <div class="acepciones">
+      <h3>Acepciones:</h3>
+      <div *ngFor="let meaning of resultado.meanings; let i = index" class="significado">
+        <h4>{{ i + 1 }}. {{ meaning.partOfSpeech | uppercase }}</h4>
+        
+        <ol>
+          <li *ngFor="let definition of meaning.definitions">
+            <strong>{{ definition.definition }}</strong>
+            <p *ngIf="definition.example" class="ejemplo">
+              Ejemplo: <em>{{ definition.example }}</em>
+            </p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>

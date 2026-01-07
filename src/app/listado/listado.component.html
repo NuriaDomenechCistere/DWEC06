@@ -1,0 +1,120 @@
+<div class="listado-container">
+  <div class="header">
+    <h1>Mi Lista de Palabras</h1>
+    <button *ngIf="!mostrarFormulario" (click)="abrirFormularioCrear()" class="btn-crear">
+      + Nueva Palabra
+    </button>
+  </div>
+
+  <div *ngIf="mostrarFormulario" class="formulario">
+    <h2>{{ modoEdicion ? 'Editar Palabra' : 'Nueva Palabra' }}</h2>
+
+    <div class="campo">
+      <label>Nombre de la palabra:</label>
+      <input type="text" [(ngModel)]="palabraForm.nombre" name="nombre">
+    </div>
+
+   <div class="campo">
+  <label>Acepciones:</label>
+  
+  <div class="acepcion-input">
+    <input 
+      type="text" 
+      [(ngModel)]="palabraForm.acepciones[0]"
+      name="acepcion0"
+      placeholder="Primera acepción">
+  </div>
+  
+  <div class="acepcion-input" *ngIf="palabraForm.acepciones.length >= 2">
+    <input 
+      type="text" 
+      [(ngModel)]="palabraForm.acepciones[1]"
+      name="acepcion1"
+      placeholder="Segunda acepción">
+    <button (click)="eliminarAcepcion(1)" type="button" class="btn-eliminar-acepcion">
+      X
+    </button>
+  </div>
+  
+  <div class="acepcion-input" *ngIf="palabraForm.acepciones.length >= 3">
+    <input 
+      type="text" 
+      [(ngModel)]="palabraForm.acepciones[2]"
+      name="acepcion2"
+      placeholder="Tercera acepción">
+    <button (click)="eliminarAcepcion(2)" type="button" class="btn-eliminar-acepcion">
+      X
+    </button>
+  </div>
+  
+  
+  <div class="acepcion-input" *ngIf="palabraForm.acepciones.length >= 4">
+    <input 
+      type="text" 
+      [(ngModel)]="palabraForm.acepciones[3]"
+      name="acepcion3"
+      placeholder="Cuarta acepción">
+    <button (click)="eliminarAcepcion(3)" type="button" class="btn-eliminar-acepcion">
+      X
+    </button>
+  </div>
+
+  <div class="acepcion-input" *ngIf="palabraForm.acepciones.length >= 5">
+    <input 
+      type="text" 
+      [(ngModel)]="palabraForm.acepciones[4]"
+      name="acepcion4"
+      placeholder="Quinta acepción">
+    <button (click)="eliminarAcepcion(4)" type="button" class="btn-eliminar-acepcion">
+      X
+    </button>
+  </div>
+  
+  <!-- Botón para añadir más acepciones -->
+  <button 
+    (click)="agregarAcepcion()" 
+    type="button" 
+    class="btn-agregar-acepcion"
+    *ngIf="palabraForm.acepciones.length < 5">
+    + Añadir acepción
+  </button>
+  
+  <!-- Mensaje cuando ya hay 5 -->
+  <p *ngIf="palabraForm.acepciones.length >= 5">
+    Máximo 5 acepciones alcanzado
+  </p>
+</div>
+
+    <div class="botones-formulario">
+      <button (click)="guardarPalabra()" class="btn-guardar">
+        {{ modoEdicion ? 'Actualizar' : 'Guardar' }}
+      </button>
+      <button (click)="cancelarFormulario()" class="btn-cancelar">
+        Cancelar
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="!mostrarFormulario" class="lista-palabras">
+    <p *ngIf="palabras.length === 0" class="vacio">
+      No tienes palabras guardadas. Ve al apartado buscar y podrás hacer una búsqueda de palabras en inglés.
+    </p>
+
+    <div *ngFor="let palabra of palabras" class="palabra-card">
+      <div class="palabra-header">
+        <h3>{{ palabra.nombre }}</h3>
+        <div class="acciones">
+          <button (click)="editarPalabra(palabra)" class="btn-editar">Editar</button>
+          <button (click)="eliminarPalabra(palabra.id)" class="btn-eliminar">Eliminar</button>
+        </div>
+      </div>
+
+      <div class="acepciones-lista">
+        <strong>Acepciones:</strong>
+        <ol>
+          <li *ngFor="let acepcion of palabra.acepciones">{{ acepcion }}</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</div>
